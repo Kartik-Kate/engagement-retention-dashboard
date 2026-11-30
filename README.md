@@ -55,6 +55,9 @@ Sidebar controls: CSV upload with 10 automatic data checks, adjustable balance a
 
 A six-page report: Executive Overview, Engagement vs Churn, Product Utilization, High-Value Disengaged Detector, Retention Strength and Risk Drivers (Key Influencers and Decomposition Tree). Balance, salary and RSI thresholds are what-if parameters, and the slicers are synchronised across pages.
 
+![Power BI Executive Overview](screenshots/powerbi/01_executive_overview.png)
+![Power BI High-Value Disengaged Detector](screenshots/powerbi/04_high_value_disengaged_detector.png)
+
 ## Run Locally
 
 ```bash
@@ -72,7 +75,8 @@ Keep `European_Bank.csv` in the same folder as `app.py`. A different file with t
 ├── app.py                # Streamlit dashboard
 ├── requirements.txt      # streamlit, pandas, numpy, plotly
 ├── European_Bank.csv     # Dataset (10,000 customers)
-├── screenshots/          # Dashboard screenshots
+├── screenshots/          # Streamlit dashboard screenshots
+│   └── powerbi/          # Power BI report screenshots
 └── README.md
 ```
 
