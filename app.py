@@ -1,4 +1,5 @@
 # ---------- 1. IMPORTS ----------
+from pathlib import Path              # builds file paths that work on any computer
 import numpy as np                    # fast array maths (used to build engagement profiles)
 import pandas as pd                   # handles the data table (a DataFrame)
 import plotly.express as px           # interactive charts
@@ -207,7 +208,8 @@ def findings_to_text(lines):
 # ---------- 5. SIDEBAR: LOAD DATA ----------
 st.sidebar.header("📂 Data")
 uploaded_file = st.sidebar.file_uploader("Upload churn CSV (optional)", type="csv")
-source = uploaded_file if uploaded_file is not None else "European_Bank.csv"
+# Look for the CSV in the same folder as this file, wherever the app is launched from.
+source = uploaded_file if uploaded_file is not None else str(Path(__file__).parent / "European_Bank.csv")
 
 try:
     raw_df = load_data(source)
