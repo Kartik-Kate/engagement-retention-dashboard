@@ -2,7 +2,7 @@
 
 An interactive Streamlit dashboard and Power BI report that show how **customer engagement** (account activity and product holding) relates to churn in European retail banking, and which customers a retention team should contact first.
 
-**Live dashboard:** https://YOUR-APP-NAME.streamlit.app/
+**Live dashboard:** https://engagement-retention-dashboard-enkawk5ssrts8wkgues2i7.streamlit.app/
 
 ![Engagement vs Churn](screenshots/01_engagement_vs_churn.png)
 
