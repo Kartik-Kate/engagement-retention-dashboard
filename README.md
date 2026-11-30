@@ -4,6 +4,8 @@ An interactive Streamlit dashboard and Power BI report that show how **customer 
 
 **Live dashboard:** https://engagement-retention-dashboard-enkawk5ssrts8wkgues2i7.streamlit.app/
 
+Documents: Research Report · Executive Summary
+
 ![Engagement vs Churn](screenshots/01_engagement_vs_churn.png)
 
 ## Overview
@@ -18,6 +20,13 @@ Most churn studies ask who the customer is. This project asks how the customer *
 - **Credit cards barely matter**: card holders and non-holders differ by 0.6 percentage points.
 - **1,584 premium customers are inactive but still with the bank**, holding €210.6M: the priority outreach list.
 - **Germany is the highest-risk market** (32.4% churn, against about 16% in France and Spain).
+
+## Recommendations
+- **Re-engage inactive customers before offering card promotions.**
+- **Contact the 1,584 inactive premium customers first, using the downloadable priority list.**
+- **Move active single-product customers to a second product.**
+- **Review the 3–4 product groups as a process question before any campaign.**
+-** Prioritize Germany, and use the RSI as a monthly early-warning flag.**
 
 ## Features
 
